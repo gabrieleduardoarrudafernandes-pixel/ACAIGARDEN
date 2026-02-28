@@ -1,0 +1,61 @@
+[
+  {
+    "id": "47f712ad-9863-47f5-9135-beb30cf15c03",
+    "customerName": "marcos paulo",
+    "items": [
+      {
+        "id": "e5c61554-a7bb-4f52-88ad-dc3c0793e3b1",
+        "productName": "Açaí",
+        "size": "P",
+        "basePrice": 24.99,
+        "selectedFruits": [
+          {
+            "id": "f1",
+            "name": "Banana",
+            "price": 0,
+            "category": "Frutas"
+          }
+        ],
+        "selectedComplements": [
+          {
+            "id": "c1",
+            "name": "Ovomaltine",
+            "price": 0,
+            "category": "Complementos"
+          },
+          {
+            "id": "c6",
+            "name": "Leite em Pó",
+            "price": 0,
+            "category": "Complementos"
+          }
+        ],
+        "selectedCremes": [
+          {
+            "id": "cr2",
+            "name": "Leite Condensado",
+            "price": 0,
+            "category": "Cremosos"
+          }
+        ],
+        "isZero": true,
+        "zeroSurcharge": 1.99,
+        "observation": "tira granola",
+        "total": 26.979999999999997
+      },
+      {
+        "id": "b695a3bb-9178-41c3-845c-b09a17b288f1",
+        "productName": "Guaraná",
+        "size": "Unico",
+        "basePrice": 7.99,
+        "selectedFruits": [],
+        "selectedComplements": [],
+        "selectedCremes": [],
+        "total": 7.99
+      }
+    ],
+    "total": 34.97,
+    "status": "pending",
+    "createdAt": "2026-02-28T14:27:37.276Z"
+  }
+]
